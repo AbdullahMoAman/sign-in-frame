@@ -11,7 +11,7 @@ body {
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  background: url("dark.jpg") no-repeat;
+  background: url("photos/dark.jpg") no-repeat;
   background-size: cover;
   background-position: right;
 }
